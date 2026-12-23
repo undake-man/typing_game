@@ -51,3 +51,13 @@ ROS 2を使用したタイピングゲームです。
 ```bash
 $ cd ~/ros2_ws/src
 $ git clone https://github.com/undake-man/typing_game.git
+$ cd ~/ros2_ws
+$ source /opt/ros/jazzy/setup.bash
+$ colcon build --packages-select typing_game
+$ source ~/ros2_ws/install/setup.bash
+$ ros2 run typing_game game_master
+$ cd ~/ros2_ws
+$ source install/setup.bash
+$ ros2 run typing_game typing_player
+```
+
