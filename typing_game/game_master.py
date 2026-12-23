@@ -84,6 +84,10 @@ class GameMaster(Node):
 
         total = len(self.words)
         rate = self.correct_count / total * 100
+        end_time = time.perf_counter()
+        elapsed_time = end_time - self.start_time
+
+
 
         print('\n========================')
         print('       結果発表')
