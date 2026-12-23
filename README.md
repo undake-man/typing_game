@@ -34,3 +34,13 @@ ROS 2を使用したタイピングゲームです。
 - ゲームマスターからお題を受信する。
 - キーボードから回答を入力する。
 - 入力した回答をゲームマスターに送信する。
+
+## トピック
+
+| ノード | 通信 | トピック名 | メッセージ型 |
+|---|---|---|---|
+| game_master | Publish | /typing/word | std_msgs/msg/String |
+| game_master | Subscribe | /typing/answer | std_msgs/msg/String |
+| typing_player | Subscribe | /typing/word | std_msgs/msg/String |
+| typing_player | Publish | /typing/answer | std_msgs/msg/String |
+
