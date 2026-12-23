@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'game_master = typing_game.game_master:main',
+            'typing_player = typing_game.typing_player:main',
         ],
     },
 )
