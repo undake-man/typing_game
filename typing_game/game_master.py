@@ -3,6 +3,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 import rclpy
+import time
 from rclpy.node import Node
 from std_msgs.msg import String
 
@@ -50,6 +51,7 @@ class GameMaster(Node):
     def start_game(self):
         if self.word_pub.get_subscription_count() > 0:
             self.timer.cancel()
+            self.start_time = time.perf_counter()
             self.publish_word()
 
     def publish_word(self):
