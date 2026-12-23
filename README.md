@@ -44,3 +44,10 @@ ROS 2を使用したタイピングゲームです。
 | typing_player | Subscribe | /typing/word | std_msgs/msg/String |
 | typing_player | Publish | /typing/answer | std_msgs/msg/String |
 
+## 使い方
+
+### 1. リポジトリをダウンロードする
+
+```bash
+$ cd ~/ros2_ws/src
+$ git clone https://github.com/undake-man/typing_game.git
