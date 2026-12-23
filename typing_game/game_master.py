@@ -95,6 +95,7 @@ class GameMaster(Node):
         print(f'問題数：{total}問')
         print(f'正解数：{self.correct_count}問')
         print(f'正解率：{rate:.1f}%')
+        print(f'かかった時間：{elapsed_time:.1f}秒')
         print('ゲーム終了！')
 
         # ゲーム終了を通知
