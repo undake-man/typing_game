@@ -4,6 +4,8 @@
 
 import rclpy
 import time
+import random
+
 from rclpy.node import Node
 from std_msgs.msg import String
 
