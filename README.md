@@ -48,18 +48,52 @@ ROS 2を使用したタイピングゲームです。
 
 ### 1. リポジトリをダウンロードする
 
+GitHubからパッケージをダウンロードします。
+
 ```bash
 $ cd ~/ros2_ws/src
 $ git clone https://github.com/undake-man/typing_game.git
+```
+
+### 2. パッケージをビルドする
+
+ダウンロードしたパッケージをビルドします。
+
+```bash
 $ cd ~/ros2_ws
 $ source /opt/ros/jazzy/setup.bash
 $ colcon build --packages-select typing_game
+```
+
+### 3. 環境を設定する
+
+ROS 2からパッケージを実行できるようにします。
+
+```bash
 $ source ~/ros2_ws/install/setup.bash
+```
+
+### 4. ゲームマスターを起動する
+
+1つ目のターミナルで実行します。
+
+```bash
 $ ros2 run typing_game game_master
+```
+
+### 5. プレイヤーを起動する
+
+2つ目のターミナルで実行します。
+
+```bash
 $ cd ~/ros2_ws
 $ source install/setup.bash
 $ ros2 run typing_game typing_player
 ```
+
+ゲームマスターとプレイヤーが接続するとゲームが始まります。
+
+表示された英単語を入力してEnterキーを押してください。
 
 ## 結果表示
 
@@ -81,6 +115,7 @@ $ ros2 run typing_game typing_player
 正解率：90.0%
 かかった時間：35.2秒
 ゲーム終了！
+```
 
 ## ライセンス
 
