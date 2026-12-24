@@ -90,8 +90,6 @@ class GameMaster(Node):
         end_time = time.perf_counter()
         elapsed_time = end_time - self.start_time
 
-
-
         print('\n========================')
         print('       結果発表')
         print('========================')
