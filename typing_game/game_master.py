@@ -53,6 +53,7 @@ class GameMaster(Node):
     def start_game(self):
         if self.word_pub.get_subscription_count() > 0:
             self.timer.cancel()
+            random.shuffle(self.words)
             self.start_time = time.perf_counter()
             self.publish_word()
 
