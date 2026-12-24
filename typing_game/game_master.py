@@ -2,10 +2,10 @@
 # SPDX-FileCopyrightText: 2026 Koki Goto
 # SPDX-License-Identifier: BSD-3-Clause
 
-import rclpy
-import time
 import random
+import time
 
+import rclpy
 from rclpy.node import Node
 from std_msgs.msg import String
 
